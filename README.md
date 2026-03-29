@@ -4,6 +4,10 @@
 
 DataPilot is a powerful tool that automatically generates test cases for SQL queries and visualizes SQL node coverage. It parses SQL statements using Apache Calcite, extracts table/column information, generates intelligent mock data, and tracks which SQL nodes are covered by the test data.
 
+<p align="center">
+  <img src="docs/demo.gif" alt="DataPilot Demo" width="600">
+</p>
+
 ## Features
 
 - **SQL Parsing**: Parse SQL statements using Apache Calcite with support for extensible SQL dialects
@@ -156,3 +160,6 @@ public class MySqlDialectProvider implements SqlDialectProvider {
 ## License
 
 MIT License
+
+
+[def]: docs/demo.gif
