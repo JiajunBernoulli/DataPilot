@@ -17,3 +17,4 @@ logs/
 
 # Maven
 .m2/
+.mvn/toolchains.xml

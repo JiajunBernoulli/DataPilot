@@ -116,6 +116,31 @@ This applies to:
 - Git commit messages
 - API documentation and comments
 
+## Commit Message Convention
+
+All commit messages must use the following prefixes:
+
+- `feat:` - New features or functionality
+- `fix:` - Bug fixes
+- `refactor:` - Code refactoring (no functional changes)
+- `docs:` - Documentation changes
+- `test:` - Adding or updating tests
+- `chore:` - Maintenance tasks, dependencies, build changes
+
+Format:
+```
+<prefix>: <简短描述>
+
+<可选的详细说明>
+```
+
+Examples:
+```
+feat: add PostgreSQL dialect support
+fix: resolve column extraction for aliased tables
+refactor: simplify coverage calculation logic
+```
+
 ## Important Notes
 
 ### SqlNode Serialization
